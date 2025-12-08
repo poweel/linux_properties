@@ -12,7 +12,7 @@ A lightweight, high-performance property system designed for embedded systems, b
 - **Lightweight Service**: Centralized property management daemon
 - **Embedded Friendly**: Minimal dependencies, configurable memory usage
 
-> 📊 **详细对比分析**: 参见 [PROJECT_OVERVIEW.md](PROJECT_OVERVIEW.md) 了解本系统与Android原版的详细技术对比，包括兼容性保证、架构差异、移植策略等完整分析。
+> 📊 **详细对比分析**: 参见 [PROJECT_OVERVIEW.md](/docs/PROJECT_OVERVIEW.md) 了解本系统与Android原版的详细技术对比，包括兼容性保证、架构差异、移植策略等完整分析。
 
 ## Architecture
 
