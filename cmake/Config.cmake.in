@@ -1,0 +1,37 @@
+# SystemPropertiesConfig.cmake.in
+# CMake configuration file for the Embedded Property System
+
+@PACKAGE_INIT@
+
+# Set the version
+set(SystemProperties_VERSION @PROJECT_VERSION@)
+
+# Find package dependencies
+include(CMakeFindDependencyMacro)
+find_dependency(Threads)
+
+# Include the targets file
+include("${CMAKE_CURRENT_LIST_DIR}/SystemPropertiesTargets.cmake")
+
+# Set the include directories
+set(SystemProperties_INCLUDE_DIRS "@PACKAGE_CMAKE_INSTALL_PREFIX@/include")
+
+# Set the library
+set(SystemProperties_LIBRARIES SystemProperties::system_properties)
+
+# Provide legacy variables for backwards compatibility
+set(SYSTEM_PROPERTIES_FOUND TRUE)
+set(SYSTEM_PROPERTIES_INCLUDE_DIRS ${SystemProperties_INCLUDE_DIRS})
+set(SYSTEM_PROPERTIES_LIBRARIES ${SystemProperties_LIBRARIES})
+
+# Create imported targets if they don't exist
+if(NOT TARGET SystemProperties::system_properties)
+    add_library(SystemProperties::system_properties UNKNOWN IMPORTED)
+    set_target_properties(SystemProperties::system_properties PROPERTIES
+        IMPORTED_LOCATION "@PACKAGE_CMAKE_INSTALL_PREFIX@/lib/libsystem_properties.a"
+        INTERFACE_INCLUDE_DIRECTORIES "${SystemProperties_INCLUDE_DIRS}"
+        INTERFACE_LINK_LIBRARIES "Threads::Threads"
+    )
+endif()
+
+check_required_components(SystemProperties)
