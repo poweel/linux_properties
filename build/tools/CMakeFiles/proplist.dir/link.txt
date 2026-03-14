@@ -1,0 +1,1 @@
+/usr/bin/cc  -Wall -Wextra -O2 -Wno-unused-parameter -Wno-unused-function -rdynamic -Wl,--dependency-file=CMakeFiles/proplist.dir/link.d CMakeFiles/proplist.dir/proplist.c.o -o proplist  ../libsystem_properties.a -lpthread

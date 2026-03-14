@@ -1,0 +1,1 @@
+/usr/bin/cc  -Wall -Wextra -O2 -Wno-unused-parameter -Wno-unused-function -rdynamic -Wl,--dependency-file=CMakeFiles/watcher_example.dir/link.d CMakeFiles/watcher_example.dir/watcher_example.c.o -o watcher_example  ../libsystem_properties.a -lpthread

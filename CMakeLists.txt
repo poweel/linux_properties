@@ -27,6 +27,7 @@ include_directories(src)
 set(CORE_SOURCES
     src/prop_area.c
     src/system_properties.c
+    src/channel.c
 )
 
 set(SERVICE_SOURCES
