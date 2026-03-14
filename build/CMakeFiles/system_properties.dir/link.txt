@@ -1,2 +1,0 @@
-/usr/bin/ar qc libsystem_properties.a CMakeFiles/system_properties.dir/src/prop_area.c.o CMakeFiles/system_properties.dir/src/system_properties.c.o CMakeFiles/system_properties.dir/src/channel.c.o
-/usr/bin/ranlib libsystem_properties.a

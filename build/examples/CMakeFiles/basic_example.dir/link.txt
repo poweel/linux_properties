@@ -1,1 +1,0 @@
-/usr/bin/cc  -Wall -Wextra -O2 -Wno-unused-parameter -Wno-unused-function -rdynamic -Wl,--dependency-file=CMakeFiles/basic_example.dir/link.d CMakeFiles/basic_example.dir/basic_example.c.o -o basic_example  ../libsystem_properties.a -lpthread

@@ -1,1 +1,0 @@
-/usr/bin/cc  -Wall -Wextra -O2 -Wno-unused-parameter -Wno-unused-function -rdynamic -Wl,--dependency-file=CMakeFiles/test_channel.dir/link.d CMakeFiles/test_channel.dir/test_channel.c.o -o test_channel  ../libsystem_properties.a -lpthread
