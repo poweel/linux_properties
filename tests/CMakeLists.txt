@@ -24,3 +24,8 @@ add_test(NAME PropertyService COMMAND test_service)
 add_executable(test_perf_1000 test_perf_1000.c)
 target_link_libraries(test_perf_1000 system_properties)
 add_test(NAME Performance1000 COMMAND test_perf_1000)
+
+# Channel tests
+add_executable(test_channel test_channel.c)
+target_link_libraries(test_channel system_properties pthread)
+add_test(NAME ChannelCommunication COMMAND test_channel)
